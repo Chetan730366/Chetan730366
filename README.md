@@ -1,4 +1,4 @@
-# Hi, I'm Chetan Kumar 👋
+# Hi, I'm Chetan 👋
 
 **Frontend Developer | React.js | JavaScript | Responsive Web Development**
 
@@ -9,7 +9,7 @@ I'm currently working as a **Frontend Developer at Blackcat** and pursuing a **M
 ## 🔗 Connect with me
 
 - **Portfolio:** [my-portfolio-q3bi.vercel.app](https://my-portfolio-q3bi.vercel.app)
-- **LinkedIn:** [Chetan Kumar](https://www.linkedin.com/in/chetan-kumar-402804229/)
+- **LinkedIn:** [Chetan](https://www.linkedin.com/in/chetan-kumar-402804229/)
 - **Email:** [chetan730366@gmail.com](mailto:chetan730366@gmail.com)
 
 ## 🧰 Technologies and tools
@@ -32,7 +32,7 @@ I'm currently working as a **Frontend Developer at Blackcat** and pursuing a **M
 
 I'm continuously improving my frontend development skills and strengthening my knowledge of React.js, JavaScript and modern web development.
 
-I keep a record of topics studied, hands-on practice and next steps in my **[Daily Learning Log](LEARNING_LOG.md)**. Entries are added after I complete the practice.
+I keep a record of topics studied, hands-on practice and next steps in my **[Daily Learning Log](LEARNING_LOG.md)**. I add entries after completing each practice session.
 
 ## 📈 GitHub activity
 
