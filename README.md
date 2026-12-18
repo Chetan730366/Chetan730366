@@ -9,7 +9,7 @@ I'm currently working as a **Frontend Developer at Blackcat** and pursuing a **M
 ## 🔗 Connect with me
 
 - **Portfolio:** [my-portfolio-q3bi.vercel.app](https://my-portfolio-q3bi.vercel.app)
-- **LinkedIn:** [Chetan](https://www.linkedin.com/in/chetan-kumar-402804229/)
+- **LinkedIn:** [Chetan Kumar](https://www.linkedin.com/in/chetan-kumar-402804229/)
 - **Email:** [chetan730366@gmail.com](mailto:chetan730366@gmail.com)
 
 ## 🧰 Technologies and tools
